@@ -73,20 +73,6 @@ An exploratory analysis of multichannel electronics sales across **Jordan and Le
 
 [![View E-Commerce Sales Analysis](https://img.shields.io/badge/View_Project-E--Commerce_Analysis-0E7490?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YazeedAlzoubi05/Ecommerce-sales-analysis)
 
-### Student Performance Prediction
-
-A regression workflow using **Ridge Regression** to predict student performance. It includes exploratory analysis, categorical encoding, leakage-safe standardization, feature interpretation, and train/test evaluation.
-
-**Result:** approximately **1.61 MAE** on a 0–100 performance scale.
-
-[![View Student Performance Prediction](https://img.shields.io/badge/View_Project-Student_Performance-14B8A6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YazeedAlzoubi05/Predicting-Student-Performance)
-
-### Expense Tracker
-
-A Python command-line application supporting expense creation, viewing, updating, deletion, validation, local file persistence, overall spending totals, and category-level summaries.
-
-[![View Expense Tracker](https://img.shields.io/badge/View_Project-Expense_Tracker-0E7490?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YazeedAlzoubi05/Expense-Tracker-Project)
-
 ## Education
 
 **Bachelor of Science in Computer Science**  
